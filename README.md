@@ -1,4 +1,5 @@
 # PROJECT 1: CAT CARDS
+By me (Reyna Bojorge-Castro) Sept 22, 2026
 
 ## Wireframe & Concept
 [Research and Notes](https://app.milanote.com/1X1xUe18uB6rcF?p=rdY0cvgP1BM)
